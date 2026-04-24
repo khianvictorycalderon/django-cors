@@ -13,7 +13,7 @@ Testing Django as an API server for external services.
     DJANGO_ENV=development
     DJANGO_SECRET_KEY=your-key-here
     DEBUG=True
-    ALLOWED_HOSTS=web1.com,web2.com,web3.com
+    ALLOWED_HOSTS= localhost:7000, apixer.vercel.app
     ```
     Change the allowed credentials depending on where you want your project to be tested.
 4. Run the following command for database migration:

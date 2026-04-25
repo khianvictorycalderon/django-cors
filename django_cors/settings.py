@@ -17,7 +17,12 @@ if not SECRET_KEY:
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.getenv("DEBUG", "False").lower() == "true"
 
-ALLOWED_HOSTS = os.getenv("ALLOWED_HOSTS", "").replace(" ", "").split(",")
+def parse_env_list(name):
+    return [x.strip() for x in os.getenv(name, "").split(",") if x.strip()]
+
+ALLOWED_HOSTS = parse_env_list("ALLOWED_HOSTS")
+CORS_ALLOWED_ORIGINS = parse_env_list("CORS_ALLOWED_ORIGINS")
+CSRF_TRUSTED_ORIGINS = parse_env_list("CSRF_TRUSTED_ORIGINS")
 
 # Application definition
 

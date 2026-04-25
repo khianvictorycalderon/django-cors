@@ -1,6 +1,9 @@
 # Django Cors
 Testing Django as an API server for external services.
 
+## Preview
+![Preview](preview.png)
+
 ## Setup
 1. Clone this repository by running `git clone https://github.com/khianvictorycalderon/django-cors.git`
 2. Generate a safe key using this command in your python interpreter or cmd:

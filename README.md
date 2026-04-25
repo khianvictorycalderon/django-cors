@@ -21,8 +21,8 @@ Testing Django as an API server for external services.
     - `python manage.py migrate` or `py manage.py migrate`
 5. To run the server, run `py manage.py runserver` or `python manage.py runserver`
     NOTE: If you encounter `Error: You don't have permission to access that port.`, just use a different port, for example:
-    - `py manage.py runserver 8001`
-    - `python manage.py runserver 8002`
+    - `py manage.py runserver 7000`
+    - `python manage.py runserver 7000`
     8001 and 8002 are the port.
 6. To create another app, just run `python manage.py startapp <app-name>` or `py manage.py startapp <app-name>`, example: `py manage.py startapp myapp`
 

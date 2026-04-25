@@ -28,4 +28,4 @@ Testing Django as an API server for external services.
 
 ## Prerequisites:
 Install the following first (globally) if you haven't installed it yet:
-- `pip install django`
+- `pip install django django-cors-headers`
